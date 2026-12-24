@@ -1,5 +1,5 @@
 // Zorgt dat YOLO ook zonder internet werkt. Iets veranderd? Verhoog dan het versienummer.
-const CACHE='yolo-v3';
+const CACHE='yolo-v4';
 const FILES=[
 "./",
 "css/style.css",

@@ -166,3 +166,10 @@ html:not([data-test]) #phone{height:100vh;height:100dvh}html:not([data-test]) bo
 .uitleg h2{font-size:32px}.uitleg p{margin-top:8px;font-size:16px;line-height:1.42}.stippen{display:flex;gap:5px;margin:14px 0 12px}.stippen i{height:7px;flex:1;background:#231a2026;border-radius:3px}.stippen i.aan{background:#5fae82}
 .knop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:10px}.knop .btn{font-size:23px;min-height:50px;padding:6px 10px}.over{display:block;margin:4px auto 0;font-size:14px;text-decoration:underline}
 .stappen{margin:0;padding-left:22px}.stappen li{margin:9px 0}
+
+/* navigatie: papieren strook */
+#nav{position:relative;z-index:2;flex:none;height:76px;margin-top:-9px;padding:7px 8px 0;gap:0;background:#fffaf0;clip-path:polygon(0 7px,14% 2px,31% 8px,52% 3px,70% 9px,88% 2px,100% 6px,100% 100%,0 100%)}
+#nav button,#nav button[aria-current=page]{display:grid;place-items:center;padding:0;background:none;clip-path:none;color:inherit}
+#nav span{width:66px;height:58px;display:grid;place-items:center;transition:transform .3s var(--spring)}#nav svg{width:37px;height:37px;fill:none;stroke:none;display:block}
+#nav [aria-current=page] span{background:#c9e0cd;clip-path:var(--n1)}#nav button:nth-child(even)[aria-current=page] span{clip-path:var(--n2)}#nav button:active span{transform:scale(.9) rotate(-3deg)}
+#nav button:focus-visible{outline-color:#231a20}
