@@ -24,10 +24,10 @@ function newDay(){ // reeks en rustdagen bijwerken
 let V='vandaag',L=null,F=null,R=null,E=null,cur=null,timer,taps=0,hid=false;
 const flame='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 7 7 7 13a7 7 0 0 1-14 0c0-3 2-4 2-7 2 1 3 2 3 4 2-3 3-6 2-10z" fill="currentColor"/></svg>',star='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.300 4.800L18.500 22 12 18l-6.500 4 1.800-7.600L2 9.600 9 9z" fill="currentColor"/></svg>';
 // foto uit het boek; klein is de lichte versie voor overzichten en het pad
-const foto=(p,klein,label)=>`<span class="vak"><img src="fotos/${klein?'klein/':''}${p.f[0]}" width="${p.w}" height="${p.h}" alt="${label||'Foto van een houding'}" draggable="false" decoding="sync"></span>`;
+const foto=(p,klein,label)=>`<span class="vak"><img src="${klein?'klein/':''}${p.f[0]}" width="${p.w}" height="${p.h}" alt="${label||'Foto van een houding'}" draggable="false" decoding="sync"></span>`;
 const lang=p=>`--l:${Math.max(...p.naam.split(' ').map(w=>w.length))}`;
 const info=(p,boek)=>`<h2>${p.naam}</h2><p><b>${p.nl}</b><br>${p.en}</p>${boek?`<p class="blz">Boek, blz. ${p.blz}</p>`:''}<p>${p.u}</p><div><b>Let op</b><ul class="tips">${p.tips.map(t=>`<li>${t}</li>`).join('')}</ul></div>`;
-const varianten=p=>p.f.length>1?`<div><b>${p.f.length===2?'Nog een foto':'Meer foto\'s'} uit je boek</b><div class="vari" tabindex="0" role="group" aria-label="Meer foto's">${p.f.slice(1).map(f=>`<img src="fotos/${f}" alt="${p.naam}, variant" loading="lazy" draggable="false">`).join('')}</div></div>`:'';
+const varianten=p=>p.f.length>1?`<div><b>${p.f.length===2?'Nog een foto':'Meer foto\'s'} uit je boek</b><div class="vari" tabindex="0" role="group" aria-label="Meer foto's">${p.f.slice(1).map(f=>`<img src="${f}" alt="${p.naam}, variant" loading="lazy" draggable="false">`).join('')}</div></div>`:'';
 const isDue=p=>(S.due[p.id]??0)<=today(),hard=p=>S.box[p.id]===0;
 
 const LOCK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="3.5"/><rect x="4" y="10" width="16" height="12" rx="4" fill="currentColor"/></svg>';
