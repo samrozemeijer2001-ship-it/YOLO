@@ -157,3 +157,12 @@ ul.tips{margin:6px 0 0;padding-left:20px}
 html:not([data-test]) :is(#testbar,#panel){display:none!important}
 html:not([data-test]) #phone{height:100vh;height:100dvh}html:not([data-test]) body{background:#fffaf0}
 @media(min-width:700px){html:not([data-test]) #wrap{grid-template-columns:400px}html:not([data-test]) body{background:var(--page)}html:not([data-test]) #phone{height:min(820px,calc(100vh - 48px))}}
+
+/* rondleiding */
+#tour{position:absolute;inset:0;z-index:7;overflow:hidden;outline:0}.hero .foot h2{font-size:clamp(25px,8vw,31px);overflow-wrap:normal}#tour[hidden]{display:none}
+.licht{position:absolute;border-radius:16px;transition:none;box-shadow:0 0 0 3000px #231a20c7;outline:4px solid #e9ab35;outline-offset:0;pointer-events:none}.licht[style*="width:0;"]{outline:0}
+.uitleg{position:absolute;left:14px;right:14px;max-width:400px;margin-inline:auto}.uitleg.onder{bottom:14px}.uitleg.boven{top:14px}.uitleg.midden{bottom:50%;transform:translateY(50%)}
+.uitleg .wie{width:84px;margin:0 14px -11px auto}.uitleg.midden .wie{width:190px;margin:0 auto -20px}.uitleg .vel{background:#fffaf0;color:#231a20;clip-path:var(--k2);padding:20px 20px 16px}
+.uitleg h2{font-size:32px}.uitleg p{margin-top:8px;font-size:16px;line-height:1.42}.stippen{display:flex;gap:5px;margin:14px 0 12px}.stippen i{height:7px;flex:1;background:#231a2026;border-radius:3px}.stippen i.aan{background:#5fae82}
+.knop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:10px}.knop .btn{font-size:23px;min-height:50px;padding:6px 10px}.over{display:block;margin:4px auto 0;font-size:14px;text-decoration:underline}
+.stappen{margin:0;padding-left:22px}.stappen li{margin:9px 0}

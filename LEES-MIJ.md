@@ -17,6 +17,9 @@ Dubbelklik op het bestand om het in je browser te openen. De twee versies beware
 | `js/app.js` | De werking: lessen, quiz, kaarten, reeks, tokens en de zinnen van Slay |
 | `js/tekeningen.js` | Slay, de planten en de munten |
 | `js/geluid.js` | Alle geluidjes |
+| `js/rondleiding.js` | De rondleiding bij de eerste keer openen, en de installatie-uitleg |
+| `js/rondleiding.js` | De rondleiding bij de eerste keer openen, en de installatie-uitleg |
+| `js/rondleiding.js` | De rondleiding bij de eerste keer openen, en de installatie-uitleg |
 | `fotos/` | De uitgeknipte foto's uit het boek (`fotos/klein/` is voor de overzichten) |
 | `fonts/`, `icons/` | Lettertypes en app-iconen |
 | `manifest.webmanifest`, `sw.js` | Nodig voor het icoon op het beginscherm en voor gebruik zonder internet |
@@ -34,7 +37,7 @@ De foto's komen uit het boek van de opleiding. Zet de app dus op een afgeschermd
 ## Goed om te weten
 - De voortgang staat alleen op het toestel zelf. Wist Floor de gegevens van de app, dan is haar voortgang weg.
 - Na het eerste bezoek werkt alles zonder internet, behalve het versturen van een bon via WhatsApp.
-- Pas je iets aan nadat de app online staat? Verhoog dan `yolo-v1` bovenaan `sw.js` naar `yolo-v2`.
+- Pas je iets aan nadat de app online staat? Verhoog dan het nummer in `yolo-v3` bovenaan `sw.js`.
 - Staat de iPhone op stil, dan hoort Floor de geluidjes meestal niet. Uitzetten kan bij Voortgang.
 - De uitleg en aandachtspunten staan niet in het boek en zijn zelf geschreven. Laat Floor of haar docent ze nalezen.
 - Lettertypes: Londrina Solid en Rubik, SIL Open Font License.
