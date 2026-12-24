@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YOLO</title>
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="YOLO">
+<meta name="theme-color" content="#e9ab35">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button id="testbar" data-act="info">Uitleg en testknoppen</button>
+<div id="wrap">
+<main id="phone"><div id="screen" tabindex="-1"></div><nav id="nav" aria-label="Hoofdmenu"></nav><div id="modal" role="dialog" aria-modal="true" hidden><div></div></div></main>
+<aside id="panel" aria-label="Testpaneel">
+ <h2 id="pt"></h2><p id="pd" style="margin-top:8px"></p><ul id="pl"></ul>
+ <section><h3>Wat wil je hier anders?</h3><textarea id="fb" aria-label="Feedback op dit scherm" placeholder="Typ per scherm wat je wilt veranderen"></textarea><button class="btn" data-act="copy" id="cp">Kopieer al mijn feedback</button><p class="small" style="margin-top:10px">Plak het daarna in onze chat.</p></section>
+ <section><h3>Testknoppen</h3><p class="small">Alleen voor jou, Floor krijgt deze niet te zien.</p><div class="tools" id="tools"></div><p class="small" id="tstat" role="status" style="margin-top:10px"></p></section>
+ <section class="small"><p>De voortgang waarmee je begint is verzonnen. Foto's, namen en paginanummers komen uit het boek. De uitleg en aandachtspunten zijn zelf geschreven, laat Floor of haar docent die even nalezen.</p></section>
+</aside>
+</div>
+<script src="js/houdingen.js"></script>
+<script src="js/geluid.js"></script>
+<script src="js/tekeningen.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
